@@ -1,0 +1,6 @@
+[run]
+source =
+    src/assessment
+    #src/ingestion
+    #src/storage
+    #src/reporting
